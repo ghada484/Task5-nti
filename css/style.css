@@ -1,0 +1,197 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: white;
+    }
+
+    .navbar .logo {
+      font-weight: bold;
+      font-size: 20px;
+      height: 50px;
+    }
+    .navbar span{
+      position: absolute;
+      top: 35px;
+    }
+
+    .navbar .socials i {
+      margin-left: 30px;
+      width: 20px;
+      height: 20px;
+      font-size: 40px;
+    }
+
+
+
+    /* Hero Section */
+    .hero {
+      background: url(../images/remove_cleanup.jpg) center/cover no-repeat;
+      color: white;
+      text-align: left;
+      padding: 100px 60px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin: 20px 0;
+    }
+
+    .btn {
+      background: white;
+      color: #7b2ff7;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 6px;
+      display: inline-block;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    /* Subscribe Section */
+    .subscribe {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px;
+      gap: 40px;
+    }
+
+    .subscribe form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 50%;
+    }
+
+    .subscribe input {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    .subscribe button {
+      background: black;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Purple Blocks */
+    .purple-block {
+      background: #7b2ff7;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px;
+      gap: 40px;
+    }
+
+    .purple-block img {
+      max-width: 400px;
+      border-radius: 10px;
+    }
+
+    /* Image + Text Block */
+    .image-text {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px;
+      gap: 40px;
+    }
+
+    .image-text img {
+      max-width: 400px;
+      border-radius: 10px;
+    }
+
+    /* Two Numbers Section */
+    .two-numbers {
+      background: #7b2ff7;
+      color: white;
+      display: flex;
+      justify-content: space-around;
+      padding: 60px;
+      text-align: center;
+    }
+
+    /* Speakers Section */
+    /* Speakers Section */
+.speakers {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* مسافة بين البوكسات */
+  padding: 60px;
+  
+}
+
+.speaker {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* مسافة بين الصورة والنص */
+  max-width: 300px;
+  width: 50%;
+}
+
+.speaker img {
+  width: 200px;
+  height: 200px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.speaker-info h3 {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.speaker-info p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 2px 0;
+}
+
+
+    /* Final CTA */
+    .final-cta {
+      text-align: center;
+      padding: 60px;
+    }
+
+    footer {
+      background: white;
+      padding: 50px;
+    }
+    .foot span{
+      position: absolute;
+      left: 150px;
+    }
+     .foot img{
+      position: absolute;
+      top: 2630px;
+     }
+.links{
+  text-align: center;
+  font-size: 40px;
+  /* margin-bottom: 20px; */
+}
